@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Expense Tracker</string>
+    <string name="notification_listener_service_name">Expense Tracker Notification Service</string>
+</resources>
